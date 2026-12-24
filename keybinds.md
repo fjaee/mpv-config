@@ -21,6 +21,7 @@ Both lowercase and uppercase keys are bound so shortcuts work whether Caps Lock 
 | `f` / `F` | Toggle fullscreen (overrides default uppercase `F` subtitle scale decrease) |
 | `Esc` | First press exits fullscreen; second press (when windowed) minimizes the window (`scripts/esc-quit.lua`) |
 | `q` | Quit mpv |
+| `Shift+Esc` / `Ctrl+q` / `Ctrl+Q` | Quit mpv and save playback position (`quit-watch-later`, Caps-Lock-safe) |
 | `[` | Decrease playback speed by `0.10` |
 | `]` | Increase playback speed by `0.10` |
 | `Backspace` | Reset playback speed to `1.0` |
